@@ -1,0 +1,49 @@
+h1,h2{
+    text-align: center;
+}
+.parte1{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+#parteboa{
+    background-color:grey;
+}
+.menu{
+    list-style: none;
+    border:30px blue solid
+}
+.menu li {
+    position: relative;
+    float: left;
+    border-right: 10px solid green;
+    max-height: 100%;
+}
+.menu li a {
+    color: orangered;
+    text-decoration: none;
+    padding: 5px 10px;
+    display: flex;
+}
+.menu li a:hover {
+    background: purple;
+    color: black;
+    box-shadow: 5px 10px 3px yellow;
+    text-shadow: 3px 2px 1px blueviolet;
+}
+.menu li ul {
+    position: absolute;
+    top: 25px;
+    left: 0px;
+    background-color: white;
+    display: none;
+}
+.menu li:hover ul {
+    display: block;
+}
+.menu li ul li {
+    border: 1px solid brown;
+    display: block;
+    width: 100px;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questões</title>
+</head>
+<body>
+    <h2>Questões para organizar</h2>
+    <fieldset>
+        <legend align="center">Questionario</legend>
+    <form action="formulario.sql" method="post">
+        <p>Nome do cachorro: <input type="text" name="Nome" placeholder="Digite o nome que quer dá" size="50"/></p>
+
+        <p>Numero de indentificação: <input type="tel" placeholder="00000000" maxlength="8"/></p>
+
+        <p>Data de Nascimento: <input type="date"/></p>
+
+        <p>Email: <input type="email"/></p>
+
+        <p>Idade: <input type="number"/></p>
+
+        <p>Comentário:</p>
+        <textarea rows="20" cols="20"></textarea>
+        
+        <!--Estrutura de Seleção-->
+        <p>Tipo de cachorro:</p>
+        <select>
+            <option></option>
+            <option value="Pastor alemão">Pastor alemão</option>
+            <option value="Border Collie">Border Collie</option>
+            <option value="Poodle">Poodle</option>
+        </select>
+        <!--Estrutura de Opção-->
+        <p> Naturalidade:
+            <input type="radio" name="Estados" value="DF"/>DF
+            <input type="radio" name="Estados" value="GO"/>GO
+            <input type="radio" name="Estados" value="MG"/>MG
+            <input type="radio" name="Estados" value="SP"/>SP
+        </p>
+        <!--Checkbox e Envio-->
+        <br />
+        <input type="checkbox" name="responsabilidades"/>Aceito a responsabilidades em relação as necessidades do cão tratados nas leis de proteção dos animais.
+        <br />
+        <input type="checkbox" name=""/>Aceito esta organização.
+        <br />
+        <br />
+        <input type="reset" name=""/>
+        <input type="submit" name=""/>
+
+        <button>Ativar</button>
+    </form>
+    <br />
+    <br />
+    <!--Fieldset-->
+    
+        
+        <label>Nome(seu): <input type="text"/></label>
+        <br />
+        <label>Idade(sua): <input type="number"/></label>
+    </fieldset>
+</body>
+</html>
